@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="128.5mm" viewBox="0 0 90 128.5">
+<rect width="90" height="128.5" fill="#1f2630"/>
+<rect x="0.3" y="0.3" width="89.4" height="127.9" fill="none" stroke="#4a5560"/>
+<text x="45" y="5" font-family="Arial, sans-serif" font-size="4" fill="#f0f0f0" text-anchor="middle" font-weight="bold">Switch8</text>
+<text x="15.24" y="10.84" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Selector</text>
+<text x="37.25" y="10.84" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Previous</text>
+<text x="52.49" y="10.84" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Next</text>
+<text x="74.51" y="10.84" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Mute</text>
+<text x="15.24" y="40.64" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Select CV</text>
+<text x="37.25" y="40.64" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Trig Adv</text>
+<text x="59.27" y="40.64" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Mute Gate</text>
+<text x="79.59" y="40.64" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Output</text>
+<text x="13.55" y="72.81" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 1</text>
+<text x="35.56" y="72.81" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 2</text>
+<text x="57.57" y="72.81" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 3</text>
+<text x="79.59" y="72.81" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 4</text>
+<text x="13.55" y="101.60" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 5</text>
+<text x="35.56" y="101.60" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 6</text>
+<text x="57.57" y="101.60" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 7</text>
+<text x="79.59" y="101.60" font-family="Arial, sans-serif" font-size="2.2" fill="#d7dde2" text-anchor="middle">Input 8</text>
+</svg>

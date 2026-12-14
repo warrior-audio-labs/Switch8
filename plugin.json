@@ -1,0 +1,25 @@
+{
+  "slug": "Switch8",
+  "name": "Switch8",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/Switch8",
+  "manualUrl": "https://github.com/warrior-audio-labs/Switch8",
+  "sourceUrl": "https://github.com/warrior-audio-labs/Switch8",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "Switch8",
+      "name": "Switch8",
+      "description": "Accessible mono eight-way selector switch for sound sources and modulation, with CV selection, trigger advance, and mute for RackAccess.",
+      "tags": [
+        "Utility"
+      ]
+    }
+  ]
+}
